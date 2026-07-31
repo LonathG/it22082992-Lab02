@@ -1,0 +1,6 @@
+<resources>
+    <color name="main_bg">#E53935</color>
+    <color name="button_tint">#FFEA00</color>
+    <color name="button_text">#581929</color>
+    <color name="white">#FFFFFF</color>
+</resources>
